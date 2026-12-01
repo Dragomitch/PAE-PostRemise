@@ -28,7 +28,7 @@
         <springdoc.version>3.2.0</springdoc.version>
         <!-- PostgreSQL 18 binaries used by the repository integration tests (*IT): the major of
              the postgres image in docker-compose.yml -->
-        <embedded-postgres-binaries.version>18.6.0</embedded-postgres-binaries.version>
+        <embedded-postgres-binaries.version>19.0.0</embedded-postgres-binaries.version>
         <!-- Filled in by jacoco:prepare-agent; declared empty so @{argLine} always resolves -->
         <argLine></argLine>
         <!-- JaCoCo regression gates on the merged unit + integration coverage (jacoco:check in
